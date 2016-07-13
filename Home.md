@@ -27,7 +27,7 @@ The goal of this game is to keep consuming healthy food in order to keep running
 This game is a real time based, single player game. The amount of miles will keep increasing as you run. There are two choices of food, healthy and junk food. As you consume the healthy food, you will have the strength to keep running, otherwise you will gain weight and run slower, which eventually leads you to getting bitten by the dog.
 
 #### Level Design
-It is an infinite scroller background and there will be two types of food falling from the sky. The character will start running in the beginning and a dog will be right behind.
+It is an infinite scroller background and there will be two types of food falling from the sky. The character will start running in the beginning and a dog is placed right behind the character.
 
 [Back to top ^](#)
 
