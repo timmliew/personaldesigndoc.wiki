@@ -37,7 +37,7 @@ It is an infinite scroller background and there will be two types of food fallin
 
 #### Scenes
 * MainScene.sks
-* MainScene.sks
+* MainScene.swift
 * GameScene.sks
 * GameScene.swift
 
